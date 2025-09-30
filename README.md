@@ -1,2 +1,2 @@
-# flares
-This is my first repo ever
+<DOCTYPE! html>
+<title>this is my first repo</title>
